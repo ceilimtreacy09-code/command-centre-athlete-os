@@ -42,6 +42,10 @@ These are training estimates, not medical advice.
 | `const TABS` | The 11 tabs |
 | `const SHEETS` | The entry forms |
 | `const DB=` | The food list |
+| `everything that moves` | All the animation styles |
+| `split the painted fjord` | The moving scene, sparks and gliding tab disc |
+
+On a slow computer the background stops moving by itself so the app stays quick. If the device is set to reduce motion, the animations are off.
 
 ## The style guide
 
