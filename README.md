@@ -42,3 +42,7 @@ These are training estimates, not medical advice.
 | `const TABS` | The 11 tabs |
 | `const SHEETS` | The entry forms |
 | `const DB=` | The food list |
+
+## The style guide
+
+The shared look for every project is in [`.claude/skills/command-centre-style/SKILL.md`](.claude/skills/command-centre-style/SKILL.md): sliders, buttons, cards, motion, the assistant and the checks before a project ships. Claude Code picks it up when you work in this repo. To use it in another project, copy the `.claude` folder across.
