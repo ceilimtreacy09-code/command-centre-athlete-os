@@ -1,35 +1,59 @@
 # The Command Centre: Athlete OS
 
-A training dashboard in one HTML file. No libraries, no images, no build step.
+A training tracker in one HTML file. It starts at zero and works everything out from what you log. No libraries, no images, no build step.
 
 ## Open it
 
 Double-click `index.html`, or open it with Live Server in VS Code.
 
-## What is in it
+## First five minutes
 
-- 11 tabs: Today, Health, Workouts, Analysis, Strength, Nutrition, Plan, Race, Year, Brain, Sources
-- 5 looks that switch live: Glass, Calm, Editorial, Night, Kinetic
-- A tickable checklist, a session timer, a run you can scrub, a meal log and an ask box that answers from set rules
+1. Tap the round button at the top left. Add your name, goal and max heart rate.
+2. Plan tab, **Set weekly routine**. It fills every week for you.
+3. Today tab, **Check in**. Sleep alone is enough for a readiness score.
+4. The **+** button logs a session. Runs can come from a GPX or TCX file exported from Garmin, Strava and most watch apps.
 
-Ticks, logged meals and the chosen look are saved in the browser you use, not in this repo.
+## Where your data lives
 
-## Most of the numbers are samples
+- Opened from this repo: in the browser you use, on that device only.
+- Opened inside Claude: also saved privately to your Claude account.
 
-Sleep, heart rate, lifts, runs, the goal date and all watch and app data are made up. The date is fixed to 26 December 2026.
+The two copies do not talk to each other. Use **Back up everything** and **Restore a backup** on the Sources tab to move between them. No entries are stored in this repo.
 
-## Where to change things
+## How the numbers are worked out
 
-Everything is in `index.html`. Search for these names:
-
-| Name | What it holds |
+| Number | Method |
 | --- | --- |
-| `TODAY`, `START`, `GOAL` | The dates the plan is built on |
-| `ME` | Goal time, predictions, HRV, sleep, heart rate, push-ups |
-| `LOG` | Sessions done: month, day, kind, name, minutes, km, heart rate |
-| `PLAN` | Sessions to come |
-| `LIFTS`, `VOL`, `SETS` | Strength numbers |
-| `T`, `FOOD`, `PROT` | Nutrition targets, today's meals, protein per day |
-| `body[data-look=...]` | Colours, fonts and corners for each look |
+| Readiness | Sleep against target 40 %, HRV 25 %, resting heart rate 15 %, load 20 %. Uses whatever you logged |
+| Load | Minutes x effort / 5. Fitness is the 42 day average, fatigue the 7 day average |
+| VO2 max | Daniels formula, from your best run over 1.5 km in the last 90 days |
+| Race predictor | Riegel formula, from that same run |
+| Estimated max | Epley: weight x (1 + reps / 30) |
+| Meals typed in words | Rough common portions. Use exact numbers when you have the label |
 
-Most totals and charts are worked out from these. Some headlines and notes are written by hand, so check the wording after a change.
+These are training estimates, not medical advice.
+
+## Finding your way around `index.html`
+
+| Search for | What it holds |
+| --- | --- |
+| `body[data-look=` | Colours, fonts and corners for each look |
+| `function calc()` | All the sums |
+| `const TABS` | The 11 tabs |
+| `const SHEETS` | The entry forms |
+| `const DB=` | The food list |
+| `holiday scenes on the calendar` | The calendar's snow, fireworks and lanterns |
+| `function holidays` | The Irish holidays on the calendar |
+| `the assistant's answer card` | The liquid answer card on Brain. The answers are set rules, not live AI |
+| `everything that moves` | All the animation styles |
+| `split the painted fjord` | The moving scene, sparks and gliding tab disc |
+
+On a slow computer the background stops moving by itself so the app stays quick. If the device is set to reduce motion, the animations are off.
+
+## The style guide
+
+The shared look for every project is in [`.claude/skills/command-centre-style/SKILL.md`](.claude/skills/command-centre-style/SKILL.md): sliders, buttons, cards, motion, the assistant and the checks before a project ships. Claude Code picks it up when you work in this repo. To use it in another project, copy the `.claude` folder across.
+
+## Credits
+
+The calendar scenes and the answer card are based on two free Uberdesigner templates: Holiday Calendar and Self-fixing Chat.
