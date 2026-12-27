@@ -39,10 +39,10 @@ These are training estimates, not medical advice.
 | --- | --- |
 | `body[data-look=` | Colours, fonts and corners for each look |
 | `function calc()` | All the sums |
-| `const TABS` | The tabs, 12 with Board |
+| `const TABS` | The 11 tabs |
 | `const SHEETS` | The entry forms |
 | `const DB=` | The food list |
-| `spotlight, board and holiday scenes` | The Board tab (split-flap totals, six weeks in three views) and the calendar's snow, fireworks and lanterns |
+| `holiday scenes on the calendar` | The calendar's snow, fireworks and lanterns |
 | `function holidays` | The Irish holidays on the calendar |
 | `the assistant's answer card` | The liquid answer card on Brain. The answers are set rules, not live AI |
 | `everything that moves` | All the animation styles |
@@ -56,4 +56,4 @@ The shared look for every project is in [`.claude/skills/command-centre-style/SK
 
 ## Credits
 
-The Board, calendar scenes and answer card are based on free Uberdesigner templates: Spotlight Tabs, Runloom Flip Pricing, Three Views, Holiday Calendar and Self-fixing Chat. The flip numbers use Geist Pixel by Vercel (SIL Open Font License), which is inside the file.
+The calendar scenes and the answer card are based on two free Uberdesigner templates: Holiday Calendar and Self-fixing Chat.
