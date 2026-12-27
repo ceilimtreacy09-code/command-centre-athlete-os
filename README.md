@@ -39,9 +39,12 @@ These are training estimates, not medical advice.
 | --- | --- |
 | `body[data-look=` | Colours, fonts and corners for each look |
 | `function calc()` | All the sums |
-| `const TABS` | The 11 tabs |
+| `const TABS` | The tabs, 12 with Board |
 | `const SHEETS` | The entry forms |
 | `const DB=` | The food list |
+| `spotlight, board and holiday scenes` | The Board tab (split-flap totals, six weeks in three views) and the calendar's snow, fireworks and lanterns |
+| `function holidays` | The Irish holidays on the calendar |
+| `the assistant's answer card` | The liquid answer card on Brain. The answers are set rules, not live AI |
 | `everything that moves` | All the animation styles |
 | `split the painted fjord` | The moving scene, sparks and gliding tab disc |
 
@@ -50,3 +53,7 @@ On a slow computer the background stops moving by itself so the app stays quick.
 ## The style guide
 
 The shared look for every project is in [`.claude/skills/command-centre-style/SKILL.md`](.claude/skills/command-centre-style/SKILL.md): sliders, buttons, cards, motion, the assistant and the checks before a project ships. Claude Code picks it up when you work in this repo. To use it in another project, copy the `.claude` folder across.
+
+## Credits
+
+The Board, calendar scenes and answer card are based on free Uberdesigner templates: Spotlight Tabs, Runloom Flip Pricing, Three Views, Holiday Calendar and Self-fixing Chat. The flip numbers use Geist Pixel by Vercel (SIL Open Font License), which is inside the file.
